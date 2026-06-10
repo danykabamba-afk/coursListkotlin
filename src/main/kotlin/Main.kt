@@ -41,5 +41,13 @@ val list = listOf("dany ", "alin ", "samy" , "chansy", "lamama", "dav", "mira", 
     //null et elvis operateur
     var email: String? = null
     val taille=email?:println("ce texte est vide ")
+    //list avec data class
+    var produits:Produits= Produits(1,"mayo",50000.0)
+    val lisProduit=mutableListOf<Produits>()
+    lisProduit.add(produits)
+    produits= Produits(2,"soya",20000.0)
+    lisProduit.add(produits)
+    lisProduit.forEach{println(it)}
+
 
 }
